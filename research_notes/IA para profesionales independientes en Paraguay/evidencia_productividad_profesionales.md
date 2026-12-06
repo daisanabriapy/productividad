@@ -1,4 +1,19 @@
+---
+tipo: nota-de-investigacion
+tema: Evidencia de productividad por profesión
+informe: "[[IA para profesionales independientes en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+  - profesionales
+---
+
 # Evidencia sobre cómo la IA generativa cambia la productividad de profesionales y trabajadores independientes (freelancers)
+
+Informe: [[IA para profesionales independientes en Paraguay]] · Otras notas: [[perfil_segmento_paraguay|Perfil del segmento en Paraguay]] · [[flujos_y_dolores_por_profesion|Flujos y dolores por profesión]] · [[modelos_negocio_latam|Modelos de negocio en LatAm]]
 
 Notas en español. Fecha de corte: diciembre de 2026. Las cifras se tomaron de resultados de búsqueda y de páginas de fuentes primarias o institucionales. Cuando las fuentes no coinciden, se indica. Los números de encuestas son autodeclarados, salvo que se diga otra cosa. Los ensayos aleatorizados (RCT) y los estudios de campo pesan más.
 

@@ -1,4 +1,19 @@
+---
+tipo: nota-de-investigacion
+tema: Flujos y dolores por profesión
+informe: "[[IA para profesionales independientes en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+  - profesionales
+---
+
 # Flujos, dolores, herramientas y regulación por profesión en Paraguay (IA para profesionales independientes)
+
+Informe: [[IA para profesionales independientes en Paraguay]] · Otras notas: [[perfil_segmento_paraguay|Perfil del segmento en Paraguay]] · [[evidencia_productividad_profesionales|Evidencia de productividad por profesión]] · [[modelos_negocio_latam|Modelos de negocio en LatAm]]
 
 > Nota metodológica: casi todos los datos vienen de resúmenes y fragmentos de búsqueda web (diciembre 2026). Los dominios hoy.com.py, forodigitales.org y rdn.com.py no resolvieron desde este entorno y no se pudieron abrir; abc.com.py, ultimahora.com y mitic.gov.py se trataron como bloqueados según la consigna. Por eso todo lo que no se verificó en la página completa va marcado "(snippet)". Se hicieron ~18 llamadas; varias subpreguntas (psicólogos, nutricionistas, docentes, diseñadores, traductores, Carpe Base, Tesaka) quedaron sin investigar y se listan en Gaps.
 

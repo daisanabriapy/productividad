@@ -1,4 +1,19 @@
+---
+tipo: nota-de-investigacion
+tema: Perfil del segmento en Paraguay
+informe: "[[IA para profesionales independientes en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+  - profesionales
+---
+
 # Perfil cuantitativo del segmento: profesionales liberales e independientes calificados en Paraguay
+
+Informe: [[IA para profesionales independientes en Paraguay]] · Otras notas: [[evidencia_productividad_profesionales|Evidencia de productividad por profesión]] · [[flujos_y_dolores_por_profesion|Flujos y dolores por profesión]] · [[modelos_negocio_latam|Modelos de negocio en LatAm]]
 
 > Nota metodológica: en esta sesión no se pudieron abrir con WebFetch dnit.gov.py ni infonegocios.com.py (los hosts no resolvían por la configuración de red). ultimahora.com, abc.com.py, undp.org e iadb.org figuraban como posiblemente bloqueados. Casi todo lo que sigue sale de fragmentos del buscador y va marcado "(snippet)". Las fechas de cabecera de pj.gov.py y ultimahora.com muestran la fecha de rastreo (2026), no la de publicación, así que la antigüedad de algunos datos es incierta. Tipo de cambio implícito usado en las inferencias: G. 3.044.000 = USD 500,12, es decir, unos G. 6.090 por dólar ([Infobae](https://www.infobae.com/america/america-latina/2026/06/18/el-presidente-de-paraguay-reajusto-un-5-el-salario-minimo-supero-a-la-inflacion-y-alcanzara-los-usd-500/), snippet).
 

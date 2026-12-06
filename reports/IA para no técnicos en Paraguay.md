@@ -16,6 +16,8 @@ notas:
   - "[[ecosistema_politicas]]"
   - "[[evidencia_global_uso_no_tecnico]]"
   - "[[oportunidades_sectoriales]]"
+relacionado:
+  - "[[IA para profesionales independientes en Paraguay]]"
 ---
 
 # La IA paraguaya se juega en WhatsApp
@@ -126,3 +128,5 @@ La segunda implicación es que en Paraguay el modelo ganador es probablemente "I
 - [[ecosistema_politicas|Ecosistema y políticas de IA]]: Gobierno, regulación, formación, startups, empresas e IA en guaraní.
 - [[evidencia_global_uso_no_tecnico|Evidencia global de uso no técnico]]: Para qué usan la IA los no técnicos, impacto en productividad, barreras y modelos de negocio.
 - [[oportunidades_sectoriales|Oportunidades por sector]]: Mipymes y SIFEN, agro, educación, salud, turismo, frontera, BPO y sector público.
+
+Seguimiento: [[IA para profesionales independientes en Paraguay]] (foco en profesionales e independientes).

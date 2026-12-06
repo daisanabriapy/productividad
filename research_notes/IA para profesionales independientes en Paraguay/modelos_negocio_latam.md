@@ -1,4 +1,19 @@
+---
+tipo: nota-de-investigacion
+tema: Modelos de negocio en LatAm
+informe: "[[IA para profesionales independientes en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+  - profesionales
+---
+
 # Modelos de negocio y productos de IA para profesionales independientes en LatAm y su transferibilidad a Paraguay
+
+Informe: [[IA para profesionales independientes en Paraguay]] · Otras notas: [[perfil_segmento_paraguay|Perfil del segmento en Paraguay]] · [[evidencia_productividad_profesionales|Evidencia de productividad por profesión]] · [[flujos_y_dolores_por_profesion|Flujos y dolores por profesión]]
 
 > Nota metodológica: investigación hecha en diciembre de 2026 con búsquedas web. En esta sesión la descarga de páginas completas (WebFetch) estaba bloqueada para varios dominios (infonegocios.com.py, arxiv.org, abogados.com.ar), así que muchos datos vienen de los resúmenes del buscador y no de la lectura completa de la fuente. Las cifras de uso, ahorro de tiempo y adopción son casi siempre **declaraciones del propio proveedor**, sin verificación independiente.
 
