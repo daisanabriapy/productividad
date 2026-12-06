@@ -1,0 +1,96 @@
+{
+  "skills": {
+    "cpo": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "1884a62a75743df5124fae0899f83dc77b33686d91038d37d83e65eefb0021ee",
+      "skillPath": "skills/cpo/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "cto": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "fac869f2126a2b0161fb2a8053eb1212027bcd68ace094a446957a340d0a2050",
+      "skillPath": "skills/cto/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "grill": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "4d5fa23284c968c1750c2db92bb65992c15aea77a1910b427dbe9732f3dea4e2",
+      "skillPath": "skills/grill/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "ideation-engine": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "14f37cda00de6beaf5067dc5a363856d287c4394f8bb8c5e17711cb939c8385c",
+      "skillPath": "skills/ideation-engine/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "insight-engine": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "de47fe767cd26316b18e66c372e7c2072b11f619a4a04df36918d313aaa05be4",
+      "skillPath": "skills/insight-engine/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "market-research": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "89800ecb242d8df22eb42d2d122adc0a15374573623b1f8863ddc3953e0b18cb",
+      "skillPath": "skills/market-research/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "prd": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "4fa483c25863a5cf23fa2c7ea1a286c2b914af530c915e610d5bbfefcb28fb06",
+      "skillPath": "skills/prd/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "product-builder-resolver": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "30cea0fb9dd9c94b27befa01a4cd761e13885655de7d3e3b9e20be66ff5d8e95",
+      "skillPath": "skills/product-builder-resolver/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "product-metrics": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "3a947d67ff208baa531887e8c83aee8bcabb24496cebbbc7f8b6297f627e7727",
+      "skillPath": "skills/product-metrics/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "product-strategy": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "f933ea0be89f38c589f2e0975dc72a239faa48c625fc327b0eb394d8a4813f1e",
+      "skillPath": "skills/product-strategy/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "synthetic-users": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "f357cafb749cfc90c2b1057c85de3adb5e5aa3ec7ebe5660a2f47c29c2441bb6",
+      "skillPath": "skills/synthetic-users/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "ux-research": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "e617b9973dd3a5e24f4457d26ba5078df138e125bdc417a73bcd2147c771abe9",
+      "skillPath": "skills/ux-research/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    },
+    "visual-designer": {
+      "commit": "d6919b846aedb4019ed262d458ae9bc0f172e67d",
+      "computedHash": "89d7c54b6edf783f1a632202be1702c59bd1ff2b5f6a1ce808bde306fc9c7875",
+      "skillPath": "skills/visual-designer/SKILL.md",
+      "source": "pedroromeroluna/ai-first-product-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
