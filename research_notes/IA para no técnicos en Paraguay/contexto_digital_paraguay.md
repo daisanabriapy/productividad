@@ -1,4 +1,18 @@
+---
+tipo: nota-de-investigacion
+tema: Contexto digital de Paraguay
+informe: "[[IA para no técnicos en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+---
+
 # Contexto digital, económico y educativo de Paraguay para la adopción de IA por personas no técnicas
+
+Informe: [[IA para no técnicos en Paraguay]] · Otras notas: [[ecosistema_politicas|Ecosistema y políticas de IA]] · [[evidencia_global_uso_no_tecnico|Evidencia global de uso no técnico]] · [[oportunidades_sectoriales|Oportunidades por sector]]
 
 > Nota metodológica: en esta sesión no se pudieron abrir directamente abc.com.py, ultimahora.com, undp.org, indicelatam.cl, datareportal.com, conatel.gov.py ni imf.org (bloqueados por la red de la sesión). La mayoría de las cifras vienen de resúmenes de búsqueda de esas notas. La única fuente primaria leída en texto completo fue el PDF de Microsoft AI Diffusion Report 2025 H2 (tabla por país verificada). Conviene contrastar las cifras de prensa con los cuadros oficiales del INE, el BCP y la CONATEL antes de publicarlas.
 

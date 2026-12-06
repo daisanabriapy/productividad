@@ -1,4 +1,18 @@
+---
+tipo: nota-de-investigacion
+tema: Oportunidades por sector
+informe: "[[IA para no técnicos en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+---
+
 # Oportunidades sectoriales de IA para no técnicos en Paraguay
+
+Informe: [[IA para no técnicos en Paraguay]] · Otras notas: [[contexto_digital_paraguay|Contexto digital de Paraguay]] · [[ecosistema_politicas|Ecosistema y políticas de IA]] · [[evidencia_global_uso_no_tecnico|Evidencia global de uso no técnico]]
 
 > Nota metodológica: investigación hecha en diciembre de 2026 mediante búsquedas web. Los dominios abc.com.py y ultimahora.com no se pudieron abrir directamente desde este entorno (bloqueo de red), por lo que los datos de esas fuentes provienen de los resúmenes/snippets del buscador y deberían verificarse en el original. Varias notas de Última Hora aparecen con fechas de indexación (p. ej. "jul 2026") que no coinciden con su contenido; se marcan con cautela.
 

@@ -1,4 +1,18 @@
+---
+tipo: nota-de-investigacion
+tema: Ecosistema y políticas de IA
+informe: "[[IA para no técnicos en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+---
+
 # Ecosistema de IA en Paraguay: políticas, actores y programas (foco en personas no técnicas)
+
+Informe: [[IA para no técnicos en Paraguay]] · Otras notas: [[contexto_digital_paraguay|Contexto digital de Paraguay]] · [[evidencia_global_uso_no_tecnico|Evidencia global de uso no técnico]] · [[oportunidades_sectoriales|Oportunidades por sector]]
 
 > Nota metodológica: investigación hecha en diciembre de 2026. Varios sitios (mitic.gov.py, undp.org, foco.lanacion.com.py, marketdata.com.py, muchotexto.net) no se pudieron abrir desde este entorno por restricciones de red. Por eso muchos datos provienen de los resúmenes y fragmentos que devolvió el buscador, no de la lectura completa de cada página. Antes de citar cifras exactas en el informe final conviene verificarlas en la fuente original.
 

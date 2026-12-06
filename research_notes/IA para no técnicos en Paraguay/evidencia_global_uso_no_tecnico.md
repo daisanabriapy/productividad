@@ -1,4 +1,18 @@
+---
+tipo: nota-de-investigacion
+tema: Evidencia global de uso no técnico
+informe: "[[IA para no técnicos en Paraguay]]"
+created: 2026-12-06
+updated: 2026-12-06
+tags:
+  - investigacion
+  - ia
+  - paraguay
+---
+
 # Evidencia global y latinoamericana: cómo usan la IA generativa las personas no técnicas y qué modelos de negocio les sirven (aplicado a Paraguay)
+
+Informe: [[IA para no técnicos en Paraguay]] · Otras notas: [[contexto_digital_paraguay|Contexto digital de Paraguay]] · [[ecosistema_politicas|Ecosistema y políticas de IA]] · [[oportunidades_sectoriales|Oportunidades por sector]]
 
 Notas de investigación, diciembre de 2026. Fuentes principalmente de 2023 a 2026. Advertencia de método: varias cifras vienen de resúmenes de buscador o de la prensa, no del documento original. Lo indico cuando pasa. El sitio iadb.org no se pudo abrir en esta sesión (bloqueado por la red), así que las cifras del BID salen de los extractos de búsqueda de sus propias páginas.
 
